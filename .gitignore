@@ -1,4 +1,3 @@
-/.vscode/
 /vendor/
 /node_modules/
 /tests/resources/storage/
@@ -13,3 +12,4 @@ debug/
 app/sdks
 dev/yasd_init.php
 .phpunit.result.cache
+config.bat
